@@ -1,6 +1,6 @@
 {
   "store": {
-    "open": false,
+    "open": true,
     "message": "เจอกันใหม่พรุ่งนี้ 12.00 งับ ❌"
   },
   "categories": {
@@ -105,6 +105,9 @@
       "soldOut": true
     },
     "TP020": {
+      "soldOut": true
+    },
+    "TP011": {
       "soldOut": true
     }
   },
