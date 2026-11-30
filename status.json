@@ -109,6 +109,9 @@
     },
     "TP011": {
       "soldOut": true
+    },
+    "TP028": {
+      "soldOut": true
     }
   },
   "cardLocks": {
@@ -123,6 +126,6 @@
   "orderTypes": {
     "dineIn": true,
     "takeaway": true,
-    "delivery": false
+    "delivery": true
   }
 }
