@@ -6,7 +6,7 @@
   "categories": {
     "suki_type": true,
     "mama_type": true,
-    "malatod": true,
+    "malatod": false,
     "set": true,
     "noodle": true,
     "mala_sides_menu": true,
@@ -80,9 +80,6 @@
     "TP051": {
       "soldOut": true
     },
-    "SET-สายหมู": {
-      "soldOut": true
-    },
     "TP056": {
       "soldOut": true
     },
@@ -92,22 +89,10 @@
     "TP052": {
       "soldOut": true
     },
-    "TP054": {
-      "soldOut": true
-    },
     "TP015": {
       "soldOut": true
     },
     "TP025": {
-      "soldOut": true
-    },
-    "TP039": {
-      "soldOut": true
-    },
-    "TP020": {
-      "soldOut": true
-    },
-    "TP028": {
       "soldOut": true
     }
   },
