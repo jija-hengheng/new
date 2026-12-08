@@ -1,6 +1,6 @@
 {
   "store": {
-    "open": false,
+    "open": true,
     "message": "วันนี้หยุด 1 วัน ❌"
   },
   "categories": {
@@ -83,28 +83,16 @@
     "TP056": {
       "soldOut": true
     },
-    "TP029": {
-      "soldOut": true
-    },
     "TP052": {
       "soldOut": true
     },
     "TP015": {
       "soldOut": true
     },
-    "TP019": {
-      "soldOut": true
-    },
     "TP047": {
       "soldOut": true
     },
-    "TP021": {
-      "soldOut": true
-    },
     "TP053": {
-      "soldOut": true
-    },
-    "NJ001": {
       "soldOut": true
     },
     "NJ004": {
