@@ -17,6 +17,9 @@
     "10002": {
       "soldOut": true
     },
+    "10049": {
+      "soldOut": true
+    },
     "10058": {
       "soldOut": true
     },
@@ -92,16 +95,10 @@
     "TP015": {
       "soldOut": true
     },
-    "TP047": {
-      "soldOut": true
-    },
     "TP053": {
       "soldOut": true
     },
     "NJ004": {
-      "soldOut": true
-    },
-    "TP045": {
       "soldOut": true
     },
     "TP012": {
@@ -109,19 +106,11 @@
     },
     "TP011": {
       "soldOut": true
-    },
-    "TP028": {
-      "soldOut": true
     }
   },
   "cardLocks": {
     "suki_type": [
-      "s10",
-      "s9",
-      "s7",
-      "s1",
-      "s2",
-      "s3"
+      "s10"
     ],
     "noodle": [
       "n2",
