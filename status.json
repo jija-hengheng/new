@@ -1,12 +1,12 @@
 {
   "store": {
-    "open": false,
+    "open": true,
     "message": "เจอกันพรุ่งนี้ 16.00 ค่า 🙏❌"
   },
   "categories": {
     "suki_type": true,
     "mama_type": true,
-    "malatod": true,
+    "malatod": false,
     "set": true,
     "noodle": true,
     "mala_sides_menu": true,
@@ -99,6 +99,9 @@
       "soldOut": true
     },
     "TP043": {
+      "soldOut": true
+    },
+    "TP008": {
       "soldOut": true
     }
   },
