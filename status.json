@@ -139,6 +139,9 @@
     },
     "TP001": {
       "soldOut": true
+    },
+    "TP005": {
+      "soldOut": true
     }
   },
   "cardLocks": {
