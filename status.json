@@ -1,6 +1,6 @@
 {
   "store": {
-    "open": false,
+    "open": true,
     "message": "หมดค้าบเจอกันใหม่พรุ่งนี้ 🙏❌"
   },
   "categories": {
@@ -110,28 +110,16 @@
     "TP008": {
       "soldOut": true
     },
-    "TP021": {
-      "soldOut": true
-    },
     "TP004": {
       "soldOut": true
     },
     "TP033": {
       "soldOut": true
     },
-    "TP029": {
-      "soldOut": true
-    },
-    "TP019": {
-      "soldOut": true
-    },
     "TP020": {
       "soldOut": true
     },
     "TP049": {
-      "soldOut": true
-    },
-    "NJ001": {
       "soldOut": true
     },
     "TP028": {
