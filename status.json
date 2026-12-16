@@ -1,7 +1,7 @@
 {
   "store": {
-    "open": true,
-    "message": "วันนี้เปิด 14.00 งับ 🙏❌"
+    "open": false,
+    "message": "หมดงับ 🙏❌"
   },
   "categories": {
     "suki_type": true,
