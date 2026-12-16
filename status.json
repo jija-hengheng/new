@@ -119,13 +119,7 @@
     "TP033": {
       "soldOut": true
     },
-    "TP020": {
-      "soldOut": true
-    },
     "TP049": {
-      "soldOut": true
-    },
-    "TP028": {
       "soldOut": true
     },
     "SET-อิ่มจุสุดคุ้ม": {
@@ -171,6 +165,6 @@
   "orderTypes": {
     "dineIn": true,
     "takeaway": true,
-    "delivery": false
+    "delivery": true
   }
 }
