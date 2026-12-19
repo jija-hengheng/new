@@ -107,9 +107,6 @@
     "TP043": {
       "soldOut": true
     },
-    "TP033": {
-      "soldOut": true
-    },
     "SET-อิ่มจุสุดคุ้ม": {
       "soldOut": true
     },
@@ -137,9 +134,6 @@
     "TP054": {
       "soldOut": true
     },
-    "TP036": {
-      "soldOut": true
-    },
     "TP030": {
       "soldOut": true
     },
@@ -153,6 +147,18 @@
       "soldOut": true
     },
     "TP027": {
+      "soldOut": true
+    },
+    "TP028": {
+      "soldOut": true
+    },
+    "TP021": {
+      "soldOut": true
+    },
+    "TP011": {
+      "soldOut": true
+    },
+    "TP004": {
       "soldOut": true
     }
   },
