@@ -1,6 +1,6 @@
 {
   "store": {
-    "open": false,
+    "open": true,
     "message": "หมดงับ 🙏❌"
   },
   "categories": {
@@ -143,9 +143,6 @@
     "NJ004": {
       "soldOut": true
     },
-    "TP020": {
-      "soldOut": true
-    },
     "TP027": {
       "soldOut": true
     },
@@ -159,9 +156,6 @@
       "soldOut": true
     },
     "TP004": {
-      "soldOut": true
-    },
-    "TP022": {
       "soldOut": true
     },
     "TP031": {
