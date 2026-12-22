@@ -167,10 +167,7 @@
   },
   "cardLocks": {
     "suki_type": [
-      "s10",
-      "s8",
-      "s4",
-      "s2"
+      "s10"
     ],
     "noodle": [
       "n2",
