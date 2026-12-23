@@ -1,6 +1,6 @@
 {
   "store": {
-    "open": false,
+    "open": true,
     "message": "หมด🙏❌"
   },
   "categories": {
@@ -18,9 +18,6 @@
       "soldOut": true
     },
     "10003": {
-      "soldOut": true
-    },
-    "10049": {
       "soldOut": true
     },
     "10058": {
@@ -119,22 +116,7 @@
     "SET-รวมหัวปาร์ตี้": {
       "soldOut": true
     },
-    "TP001": {
-      "soldOut": true
-    },
     "TP005": {
-      "soldOut": true
-    },
-    "TP026": {
-      "soldOut": true
-    },
-    "TP046": {
-      "soldOut": true
-    },
-    "TP054": {
-      "soldOut": true
-    },
-    "TP030": {
       "soldOut": true
     },
     "TP057": {
@@ -161,16 +143,13 @@
     "TP045": {
       "soldOut": true
     },
-    "TP006": {
-      "soldOut": true
-    },
     "TP040": {
       "soldOut": true
     },
-    "TP032": {
+    "TP021": {
       "soldOut": true
     },
-    "TP021": {
+    "TP020": {
       "soldOut": true
     }
   },
