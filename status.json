@@ -1,7 +1,7 @@
 {
   "store": {
-    "open": true,
-    "message": "ปิด❌"
+    "open": false,
+    "message": "หมดค้าบบ❌"
   },
   "categories": {
     "suki_type": true,
