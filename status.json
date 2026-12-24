@@ -1,6 +1,6 @@
 {
   "store": {
-    "open": false,
+    "open": true,
     "message": "ปิด❌"
   },
   "categories": {
@@ -140,19 +140,19 @@
     "TP045": {
       "soldOut": true
     },
-    "TP040": {
-      "soldOut": true
-    },
     "TP021": {
-      "soldOut": true
-    },
-    "TP006": {
       "soldOut": true
     },
     "TP025": {
       "soldOut": true
     },
     "TP019": {
+      "soldOut": true
+    },
+    "TP039": {
+      "soldOut": true
+    },
+    "TP040": {
       "soldOut": true
     }
   },
