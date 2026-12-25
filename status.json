@@ -1,6 +1,6 @@
 {
   "store": {
-    "open": false,
+    "open": true,
     "message": "หมดค้าบบ❌"
   },
   "categories": {
@@ -128,46 +128,22 @@
     "TP011": {
       "soldOut": true
     },
-    "TP031": {
-      "soldOut": true
-    },
     "TP029": {
-      "soldOut": true
-    },
-    "TP008": {
-      "soldOut": true
-    },
-    "TP045": {
-      "soldOut": true
-    },
-    "TP021": {
       "soldOut": true
     },
     "TP025": {
       "soldOut": true
     },
-    "TP019": {
-      "soldOut": true
-    },
-    "TP039": {
-      "soldOut": true
-    },
-    "TP040": {
-      "soldOut": true
-    },
-    "TP028": {
-      "soldOut": true
-    },
-    "TP020": {
-      "soldOut": true
-    },
     "TP018": {
       "soldOut": true
     },
-    "TP047": {
+    "TP044": {
       "soldOut": true
     },
-    "TP044": {
+    "TP034": {
+      "soldOut": true
+    },
+    "TP004": {
       "soldOut": true
     }
   },
