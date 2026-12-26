@@ -1,6 +1,6 @@
 {
   "store": {
-    "open": false,
+    "open": true,
     "message": "หมดค้าบบ❌"
   },
   "categories": {
@@ -150,6 +150,18 @@
       "soldOut": true
     },
     "TP022": {
+      "soldOut": true
+    },
+    "TP020": {
+      "soldOut": true
+    },
+    "TP032": {
+      "soldOut": true
+    },
+    "TP026": {
+      "soldOut": true
+    },
+    "TP048": {
       "soldOut": true
     }
   },
